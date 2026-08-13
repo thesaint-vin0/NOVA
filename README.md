@@ -247,4 +247,4 @@ The `CheckoutItem` type (in `src/types/index.ts`) defines the payload sent to ch
 
 ## License
 
-This is a fictional demo project for showcase purposes. NOVA ONE is not a real product.
+This is a demo project for showcase purposes. NOVA ONE is not a real product.
